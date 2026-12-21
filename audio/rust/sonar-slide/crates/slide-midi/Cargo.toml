@@ -1,0 +1,12 @@
+[package]
+name = "slide-midi"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+hermes-midi = { path = "../../../crates/hermes-midi" }
+slide-core = { path = "../slide-core" }
+midly = "0.5"

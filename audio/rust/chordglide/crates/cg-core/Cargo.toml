@@ -1,0 +1,10 @@
+[package]
+name = "cg-core"
+version = "0.0.1"
+edition = "2021"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+hermes-midi = { path = "../../../crates/hermes-midi", default-features = false }

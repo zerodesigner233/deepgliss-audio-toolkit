@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>D1 DeepGliss 交付包 - hermes portal</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <script src="/static/htmx.min.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="/">
+    <span class="brand-icon">H</span>
+    hermes portal
+  </a>
+  <nav aria-label="主导航" class="header-nav">
+    <a href="/">首页</a>
+    <a href="/api" class="{{ 'active' if active == 'api' else '' }}">API</a>
+    <a href="/dashboard" class="{{ 'active' if active == 'dashboard' else '' }}">看板</a>
+    <a href="/store" class="{{ 'active' if active == 'store' else '' }}">商店</a>
+  </nav>
+</header>
+
+<main>
+  <div class="max-w-2xl mx-auto py-8">
+    <div class="card text-center" style="max-width: 600px; margin: 0 auto;">
+      <div style="width: 80px; height: 80px; margin: 0 auto 24px; opacity: 0.5;;">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 2v20M2 12h20M4.93 4.93l2.83 2.83a2 2 0 0 1 0 2.83L4.93 21.07a2 2 0 0 1-2.83 0L1.73 18.25a2 2 0 0 1-2.83 0l-2.83-2.83a2 2 0 0 1 0-2.83L4.93 7.07a2 2 0 0 1 2.83 0l2.83 2.83Z"/>
+          <circle cx="12" cy="12" r="10"/>
+        </svg>
+      </div>
+      <h1 class="page-title" style="font-size: 32px; margin-bottom: 16px;">DeepGliss 交付包</h1>
+      <p class="muted" style="font-size: 14px; margin-bottom 32px;">DeepGliss 音频处理研究交付材料</p>
+
+      <div class="grid grid-2" style="gap: 16px; margin: 0 -16px 24px;">
+        <div style="padding: 16px; background: var(--bg); border-radius: var(--radius);">
+          <h3 style="margin:0 0 8px;">文档</h3>
+          <ul class="list-check" style="font-size: 13px; line-height: 1.6;">
+            <li><a href="/contrib/deepgliss/research.md" class="muted">research.md - 核心研究文档</a></li>
+            <li><a href="#" class="muted">DeepGliss.dll - 主要 DLL</a></li>
+            <li><a href="#" class="muted">DeepGlissShim.dll -  Shim 层</a></li>
+          </ul>
+        </div>
+        <div style="padding: 16px; background: var(--bg); border-radius: var(--radius);">
+          <h3 style="margin:0 0 8px;">本机证据</h3>
+          <ul class="list-check" style="font-size: 13px; line-height: 1.6;">
+            <li><a href="D:\Hermes\work\deepgliss_shim\" class="muted">deepgliss_shim/ - 源码与证据</a></li>
+            <li><a href="#" class="muted">上游仓库: JoshuaPostel/DeepGliss</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="alert alert-warn" style="margin: 24px 0; padding: 12px; border-radius: var(--radius);">
+        <strong>无服务部署</strong>
+        <span>D1 为文档 + 证据形式，无 Web 服务。证据位于 D:\Hermes\work\deepgliss_shim\</span>
+      </div>
+
+      <div class="actions" style="gap: 8px; justify-content: center;">
+        <a href="/contrib/deepgliss/research.md" class="btn btn-primary">查看 research.md →</a>
+        <a href="/store" class="btn btn-secondary">返回商店</a>
+      </div>
+    </div>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,19 @@
+[workspace]
+members = [
+  "crates/hermes-midi",
+  "sonar-slide/crates/slide-core",
+  "sonar-slide/crates/slide-midi",
+  "sonar-slide/crates/slide-app",
+  "sonar-slide/tests",
+  "chordglide/crates/cg-core",
+  "chordglide/crates/cg-plugin",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[profile.release]
+panic = "abort"
+lto = true

@@ -1,0 +1,12 @@
+[package]
+name = "slide-app"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+slide-core = { path = "../slide-core" }
+slide-midi = { path = "../slide-midi" }
+eframe = { version = "0.29", default-features = true }
+rfd = "0.15"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"

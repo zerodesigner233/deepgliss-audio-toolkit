@@ -1,0 +1,7 @@
+[workspace]
+members = ["crates/cg-core", "crates/cg-plugin"]
+resolver = "2"
+
+[profile.release]
+panic = "abort"
+lto = true

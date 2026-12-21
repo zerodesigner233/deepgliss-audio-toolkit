@@ -1,0 +1,31 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: python -m pip install "fastapi>=0.110" "pydantic>=2" httpx jinja2 pyyaml python-multipart
+      - name: Unit tests (scripts/run_tests.py)
+        run: python scripts/run_tests.py
+  rust-tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: audio/rust
+    env:
+      CARGO_TARGET_DIR: target
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Lib tests (skip GUI crates)
+        run: cargo test -p slide-core -p slide-midi -p cg-core -p slide-integration-tests

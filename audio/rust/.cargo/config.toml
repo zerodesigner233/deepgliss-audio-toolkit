@@ -1,0 +1,3 @@
+[build]
+# 构建产物放到 D 盘临时目录，避免污染仓库（原两个项目各自的 target-dir 在此统一）
+target-dir = "D:/Hermes/tmp/hermes-rust-target"

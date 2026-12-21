@@ -1,0 +1,30 @@
+[package]
+name = "slide-integration-tests"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[dependencies]
+slide-core = { path = "../crates/slide-core" }
+slide-midi = { path = "../crates/slide-midi" }
+midly = "0.5"
+
+[[test]]
+name = "midi_roundtrip"
+path = "midi_roundtrip.rs"
+
+[[test]]
+name = "pitch_bend"
+path = "pitch_bend.rs"
+
+[[test]]
+name = "slide_generation"
+path = "slide_generation.rs"
+
+[[test]]
+name = "p1_export"
+path = "p1_export.rs"
+
+[[test]]
+name = "edge_cases"
+path = "edge_cases.rs"

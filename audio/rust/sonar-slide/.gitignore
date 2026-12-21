@@ -1,0 +1,10 @@
+/target/
+tmp/
+dist/
+*.exe
+*.pdb
+*.ilk
+*.dSYM/
+.DS_Store
+*.log
+*~
